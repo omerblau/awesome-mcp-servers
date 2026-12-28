@@ -67,6 +67,7 @@ A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open p
 - 🎮 - [Gaming](#gaming)
 - 💹 - [Finance](#finance)
 - 🧬 - [Research & Data](#research-data)
+- [Agent Data Edge](https://github.com/omerblau/x402-agent-data-edge) - Remote Cloudflare Workers Streamable HTTP MCP server with 32 tools for live DeFi/DEX/token-security/yields/gas analytics, company intelligence, contact finder, tech-stack & SEO audits, B2B lead enrichment, SEC EDGAR, jobs, GitHub & arXiv (free sample + x402 Base USDC / RapidAPI).
 - 🤝 - [AI Services](#ai-services)
 - 💻 - [Development Tools](#development-tools)
 - 📊 - [Data Visualization](#data-visualization)
